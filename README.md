@@ -2,6 +2,13 @@
 
 [简体中文](README.zh-CN.md) · [English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md)
 
+## 📥 下载直接使用 / Download & run
+
+- **免安装版**：到本仓库 **Releases** 下载 `agent-undo-windows.exe`（Windows）/ `agent-undo-macos` / `agent-undo-linux`，双击即用，无需 Python。
+- **源码一键启动**（需 Python 3.10+）：Windows 双击 `start-windows.bat`，macOS 双击 `start-mac.command`，Linux 运行 `./start-linux.sh`。
+- 打包与发布说明见 [PACKAGING.md](PACKAGING.md)。
+
+
 **A safety fuse for AI agents: snapshot before the agent works, judge dangerous commands before they run, undo in one step when it goes wrong.**
 
 Every week someone posts the same story: they let an AI agent loose on a project, the agent misunderstood one instruction — or expanded an empty variable, or "cleaned up" the wrong directory — and files that were never committed, configs that took an afternoon to tune, a whole folder of work, were simply gone. `rm -rf` does not use the trash. `git reset --hard` cannot recover what was never committed. There is no undo button in a terminal.

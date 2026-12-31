@@ -2,6 +2,13 @@
 
 [简体中文](README.zh-CN.md) · [English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md)
 
+## 📥 下载直接使用 / Download & run
+
+- **免安装版**：到本仓库 **Releases** 下载 `agent-undo-windows.exe`（Windows）/ `agent-undo-macos` / `agent-undo-linux`，双击即用，无需 Python。
+- **源码一键启动**（需 Python 3.10+）：Windows 双击 `start-windows.bat`，macOS 双击 `start-mac.command`，Linux 运行 `./start-linux.sh`。
+- 打包与发布说明见 [PACKAGING.md](PACKAGING.md)。
+
+
 **给 AI Agent 装保险丝：干活前先快照，危险命令先判断，出事一键撤销。**
 
 隔三差五就有人发同样的事故帖：让 AI Agent 放手改项目，Agent 理解错一句指令、或者变量拼空、或者"清理"错了目录——没提交的文件、调了一下午的配置、整个文件夹的工作成果，说没就没。`rm -rf` 不进回收站，`git reset --hard` 救不回没入库的内容，终端里没有撤销按钮。
