@@ -1,3 +1,5 @@
+# Copyright (c) 2026 离雨 / Muse (GitHub: 3141156041-create)
+# SPDX-License-Identifier: MIT · Watermark: MUSE-WM-0d186ee9-642dc228
 """Clean minimal desktop window: snapshot, undo, command check.
 
 Zero dependencies. Serves the single-file page on 127.0.0.1 and opens

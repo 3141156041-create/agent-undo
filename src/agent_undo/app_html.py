@@ -1,3 +1,5 @@
+# Copyright (c) 2026 离雨 / Muse (GitHub: 3141156041-create)
+# SPDX-License-Identifier: MIT · Watermark: MUSE-WM-0d186ee9-642dc228
 """Clean minimal window page: snapshot, undo, dangerous-command check.
 
 White, quiet, lots of whitespace: light sidebar, hairline separators,

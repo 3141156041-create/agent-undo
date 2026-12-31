@@ -1,3 +1,5 @@
+# Copyright (c) 2026 离雨 / Muse (GitHub: 3141156041-create)
+# SPDX-License-Identifier: MIT · Watermark: MUSE-WM-0d186ee9-642dc228
 """Command-line interface: snapshot -> let the agent work -> undo.
 
 Subcommands: snapshot / list / diff / restore / delete / prune /

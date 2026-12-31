@@ -1,3 +1,5 @@
+# Copyright (c) 2026 离雨 / Muse (GitHub: 3141156041-create)
+# SPDX-License-Identifier: MIT · Watermark: MUSE-WM-0d186ee9-642dc228
 """Snapshot store: create / list / diff / restore / prune.
 
 Pure local files, zero dependencies, no network. A snapshot copies the

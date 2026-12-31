@@ -138,3 +138,9 @@ agent-undo check --lang zh-CN -- rm -rf /
 ## License
 
 MIT
+
+## 版权与许可证
+
+Copyright (c) 2026 离雨 / Muse (GitHub: 3141156041-create)。MIT 许可证（见 `LICENSE`）；使用与分发
+必须保留版权声明与水印（`MUSE-WM-0d186ee9-642dc228`），名称/图标不随 MIT 授权。详见
+`NOTICE.md`；防篡改校验：`python pack_entry.py --verify-integrity`。
