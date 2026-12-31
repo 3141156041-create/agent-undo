@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-undo"
+version = "0.1.0"
+description = "Safety fuse for AI agents: pre-operation snapshots, dangerous-command judgement with hook-friendly exit codes, and one-step undo, in 10 languages"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Muse" }]
+keywords = ["ai-agents", "safety", "snapshot", "undo", "backup", "llm", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: System :: Archiving :: Backup",
+]
+
+[project.scripts]
+agent-undo = "agent_undo.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
