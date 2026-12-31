@@ -1,13 +1,15 @@
 # agent-undo
 
-> 🖥️ **图形窗口版**：下载 Releases 的 `agent-undo-windows.exe` 后**双击即打开窗口**，填好点按钮就能用，无需命令行；带参数运行仍是原命令行。源码双击 `start-windows.bat` / `start-mac.command` 也打开窗口。
+> 🖥️ **简约窗口版**：下载 Releases 的 `agent-undo-windows.exe` 双击打开简约窗口——打开即自动检测当前目录、常用工作目录与已有快照，一键拍快照、看改动、恢复（先确认）、判断命令危险；打开时自动检查软件更新（侧边栏也可手动查），10 大语言。带参数运行仍是原命令行，`--tk` 为旧窗口。
+
+![窗口](screenshots/window-main.png)
 
 [简体中文](README.zh-CN.md) · [English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md)
 
 ## 📥 下载直接使用 / Download & run
 
-- **免安装版**：到本仓库 **Releases** 下载 `agent-undo-windows.exe`（Windows）/ `agent-undo-macos` / `agent-undo-linux`，双击即用，无需 Python。
-- **源码一键启动**（需 Python 3.10+）：Windows 双击 `start-windows.bat`，macOS 双击 `start-mac.command`，Linux 运行 `./start-linux.sh`。
+- **免安装版**：到本仓库 **Releases** 下载对应系统的包（`agent-undo-windows.exe` / `agent-undo-macos` / `agent-undo-linux`），双击即用，无需 Python。
+- **源码一键启动**（需 Python 3.10+）：双击对应系统的启动脚本（`start-windows.bat` / `start-mac.command`），或运行 `./start-linux.sh`。
 - 打包与发布说明见 [PACKAGING.md](PACKAGING.md)。
 
 
@@ -21,7 +23,7 @@
 2. **命令检查** — 把一条 shell / PowerShell / SQL / 自然语言指令*只当文本*判断，输出风险等级（安全/低/中/高/严重）、人话解释和具体建议（先快照、改用回收站、先 dry-run、收窄路径……）。退出码可直接接 Agent hook：`0` 安全/低，`1` 中，`2` 高/严重。**绝不执行被检查的命令。**
 3. **撤销** — 对比当前状态与快照的差异（新增/删除/修改清单），一键恢复。恢复会移除快照后新增的文件（真撤销，不只是覆盖），并且**恢复前自动快照当前状态**，误恢复也能再撤销回来。
 
-零依赖、纯本地、不联网。Python 3.10+。
+零依赖，快照与命令判断全在本机；唯一联网是可选的软件更新检查（`agent-undo update`，或窗口侧边栏按钮）。Python 3.10+。
 
 ## 安装
 

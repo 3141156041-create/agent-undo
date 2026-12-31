@@ -1,13 +1,15 @@
 # agent-undo
 
-> 🖥️ **图形窗口版**：下载 Releases 的 `agent-undo-windows.exe` 后**双击即打开窗口**，填好点按钮就能用，无需命令行；带参数运行仍是原命令行。源码双击 `start-windows.bat` / `start-mac.command` 也打开窗口。
+> 🖥️ **Clean minimal window**: download `agent-undo-windows.exe` from Releases and double-click — it auto-detects the current folder, common work folders and existing snapshots; one click to snapshot, see changes, restore (with confirmation), and judge dangerous commands. Checks for software updates on open (sidebar button too), 10 languages. With arguments it is still the original CLI; `--tk` opens the old window.
+
+![窗口](screenshots/window-main.png)
 
 [简体中文](README.zh-CN.md) · [English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md)
 
 ## 📥 下载直接使用 / Download & run
 
-- **免安装版**：到本仓库 **Releases** 下载 `agent-undo-windows.exe`（Windows）/ `agent-undo-macos` / `agent-undo-linux`，双击即用，无需 Python。
-- **源码一键启动**（需 Python 3.10+）：Windows 双击 `start-windows.bat`，macOS 双击 `start-mac.command`，Linux 运行 `./start-linux.sh`。
+- **免安装版**：到本仓库 **Releases** 下载对应系统的包（`agent-undo-windows.exe` / `agent-undo-macos` / `agent-undo-linux`），双击即用，无需 Python。
+- **源码一键启动**（需 Python 3.10+）：双击对应系统的启动脚本（`start-windows.bat` / `start-mac.command`），或运行 `./start-linux.sh`。
 - 打包与发布说明见 [PACKAGING.md](PACKAGING.md)。
 
 
@@ -21,7 +23,7 @@ Every week someone posts the same story: they let an AI agent loose on a project
 2. **Check** — judge one shell / PowerShell / SQL / natural-language command *as text* and return a risk level (safe / low / medium / high / critical), a plain-language explanation and a concrete suggestion (snapshot first, use the trash, dry-run, narrow the path...). Exit codes are hook-friendly: `0` safe/low, `1` medium, `2` high/critical. **The command is never executed.**
 3. **Undo** — diff the current state against a snapshot (added / deleted / modified), then restore in one step. Restore removes files added since the snapshot (a true undo, not just an overwrite) and **auto-snapshots the current state first**, so even a wrong restore can itself be undone.
 
-Zero dependencies, purely local, no network. Python 3.10+.
+Zero dependencies, purely local snapshots and checks; the only network use is the optional software-update check (`agent-undo update`, or the window's sidebar button). Python 3.10+.
 
 ## Install
 

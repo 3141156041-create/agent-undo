@@ -102,6 +102,12 @@ def build_parser() -> argparse.ArgumentParser:
 
     p = sub.add_parser("rules", help="list dangerous-command rules")
     _common(p)
+
+    p = sub.add_parser("update", help="check GitHub Releases for a "
+                                       "newer version (online)")
+    p.add_argument("--download", action="store_true",
+                   help="download the new version into ~/Downloads")
+    _common(p)
     return parser
 
 
@@ -255,6 +261,29 @@ def main(argv: list[str] | None = None) -> int:
             emit({"rules": [{"id": r, "title": rule_title(r, lang)}
                             for r in sorted(RULE_TITLES)]},
                  "\n".join(lines))
+            return 0
+
+        if args.command_name == "update":
+            from . import updates
+            info = updates.check_software_update()
+            if info["error"]:
+                emit(info, f"update check failed (offline?): "
+                           f"{info['error']}")
+                return 0
+            lines = [f"current: {info['current']}",
+                     f"latest:  {info['latest'] or '?'}"]
+            if info["update"]:
+                lines.append(f"new version available: {info['url']}")
+                if args.download and info["asset"]:
+                    path = updates.download_update(info["asset"])
+                    info["downloaded"] = path
+                    lines.append(f"downloaded to: {path}")
+                elif args.download:
+                    lines.append("no package for this system in the "
+                                 "release; open the page above")
+            else:
+                lines.append("already up to date")
+            emit(info, "\n".join(lines))
             return 0
     except FileNotFoundError as exc:
         print(f"agent-undo: {exc}", file=sys.stderr)
