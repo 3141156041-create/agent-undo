@@ -95,7 +95,7 @@ class TestApi(unittest.TestCase):
             base = f"http://127.0.0.1:{srv.server_address[1]}"
             with urllib.request.urlopen(base + "/", timeout=10) as r:
                 self.assertEqual(r.status, 200)
-                self.assertIn("Agent Undo", r.read().decode("utf-8"))
+                self.assertIn("智能体保险丝", r.read().decode("utf-8"))
             with urllib.request.urlopen(base + "/api/state?lang=ja",
                                         timeout=10) as r:
                 data = json.loads(r.read().decode("utf-8"))

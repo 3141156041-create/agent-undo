@@ -31,7 +31,7 @@ from .core import (create_snapshot, default_store, delete_snapshot,
 from .danger import check_command
 from .i18n import detect_lang, normalize_lang
 
-TITLE = "Agent Undo"
+TITLE = "智能体保险丝"
 _ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9\-]{0,80}$")
 _ICON_SVG = (
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">'

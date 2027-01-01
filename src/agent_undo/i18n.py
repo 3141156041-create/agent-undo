@@ -39,6 +39,27 @@ def normalize_lang(value: str | None) -> str:
     return _ALIASES.get(tag.split("-")[0], "en")
 
 
+#: App display name per language, in LANGS order (brand name shown in
+#: the window title / sidebar; switches with the UI language).
+APP_NAMES = (
+    '智能体保险丝',
+    'Agent Safety Fuse',
+    'エージェント安全ヒューズ',
+    '에이전트 안전 퓨즈',
+    'Fusible de seguridad del agente',
+    'Fusible de sécurité agent',
+    'Agent-Sicherung',
+    'Fusível de segurança do agente',
+    'Предохранитель агента',
+    'صمام أمان الوكيل',
+)
+
+
+def app_name(lang: str | None = None) -> str:
+    """Display name of the app in *lang* (unknown -> fallback language)."""
+    return APP_NAMES[LANGS.index(normalize_lang(lang))]
+
+
 def detect_lang(env: dict | None = None) -> str:
     """Detect language from AGENT_UNDO_LANG / LANG / LC_ALL / LANGUAGE."""
     environ = os.environ if env is None else env

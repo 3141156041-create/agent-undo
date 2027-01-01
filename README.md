@@ -1,4 +1,4 @@
-# agent-undo
+# Agent Safety Fuse
 
 > 🖥️ **Clean minimal window**: download `agent-undo-windows.exe` from Releases and double-click — it auto-detects the current folder, common work folders and existing snapshots; one click to snapshot, see changes, restore (with confirmation), and judge dangerous commands. Checks for software updates on open (sidebar button too), 10 languages. With arguments it is still the original CLI; `--tk` opens the old window.
 

@@ -24,7 +24,7 @@ _KEYS = [
     "busy", "need_path", "need_cmd", "auto_backup", "working",
 ]
 _ROWS = {
-    "zh-CN": ["Agent 保险丝", "干活前先快照 · 危险命令先判断 · 出事一键恢复",
+    "zh-CN": ["智能体保险丝", "干活前先快照 · 危险命令先判断 · 出事一键恢复",
               "保护文件夹", "快照", "命令检查", "正在自动检测…", "已自动检测",
               "当前目录", "常用工作目录（点一下填入）", "要保护的文件夹或文件",
               "例如 D:\\我的项目 或 ~/my-project", "备注（可空）",
@@ -46,7 +46,7 @@ _ROWS = {
               "全部在本机运行，快照不上传任何数据", "正在处理，等一下",
               "请先填要保护的路径", "请先填要判断的命令",
               "恢复前自动快照", "处理中…"],
-    "en": ["Agent Undo", "Snapshot first · judge risky commands · undo in one step",
+    "en": ["Agent Safety Fuse", "Snapshot first · judge risky commands · undo in one step",
            "Protect a folder", "Snapshots", "Command check", "Detecting…",
            "Auto-detected", "Current folder", "Common work folders (tap to fill)",
            "Folder or file to protect", "e.g. D:\\my-project or ~/my-project",
@@ -73,7 +73,7 @@ _ROWS = {
            "Working — one moment", "Enter a path to protect first",
            "Enter a command to check first", "Auto-backup before restore",
            "Working…"],
-    "ja": ["Agent 保険フューズ", "作業前にスナップショット · 危険コマンド判定 · ワンクリック復元",
+    "ja": ["エージェント安全ヒューズ", "作業前にスナップショット · 危険コマンド判定 · ワンクリック復元",
            "フォルダを守る", "スナップショット", "コマンド確認", "自動検出中…",
            "自動検出済み", "現在のフォルダ", "よく使う作業フォルダ（タップで入力）",
            "守るフォルダ／ファイル", "例 D:\\my-project や ~/my-project",
@@ -97,7 +97,7 @@ _ROWS = {
            "すべてこのPCで実行、アップロードなし", "処理中です",
            "守るパスを入力してください", "判定するコマンドを入力してください",
            "復元前の自動バックアップ", "処理中…"],
-    "ko": ["Agent 안전 퓨즈", "작업 전 스냅샷 · 위험 명령 판단 · 원클릭 복원",
+    "ko": ["에이전트 안전 퓨즈", "작업 전 스냅샷 · 위험 명령 판단 · 원클릭 복원",
            "폴더 보호", "스냅샷", "명령 확인", "자동 감지 중…", "자동 감지됨",
            "현재 폴더", "자주 쓰는 작업 폴더(눌러서 입력)", "보호할 폴더/파일",
            "예 D:\\my-project 또는 ~/my-project", "메모(선택)",
@@ -119,7 +119,7 @@ _ROWS = {
            "전부 이 PC에서 실행, 업로드 없음", "처리 중입니다",
            "보호할 경로를 입력하세요", "판단할 명령을 입력하세요",
            "복원 전 자동 백업", "처리 중…"],
-    "es": ["Agent Undo", "Instantánea primero · juzga comandos · deshaz en un paso",
+    "es": ["Fusible de seguridad del agente", "Instantánea primero · juzga comandos · deshaz en un paso",
            "Proteger carpeta", "Instantáneas", "Revisar comando", "Detectando…",
            "Detectado", "Carpeta actual", "Carpetas frecuentes (toca para rellenar)",
            "Carpeta o archivo a proteger", "ej. D:\\mi-proyecto o ~/mi-proyecto",
@@ -146,7 +146,7 @@ _ROWS = {
            "Trabajando, un momento", "Escribe primero una ruta",
            "Escribe primero un comando", "Copia automática antes de restaurar",
            "Trabajando…"],
-    "fr": ["Agent Undo", "Instantané d'abord · juger les commandes · annuler en un pas",
+    "fr": ["Fusible de sécurité agent", "Instantané d'abord · juger les commandes · annuler en un pas",
            "Protéger un dossier", "Instantanés", "Vérifier une commande",
            "Détection…", "Détecté", "Dossier actuel",
            "Dossiers fréquents (toucher pour remplir)",
@@ -175,7 +175,7 @@ _ROWS = {
            "En cours, un instant", "Entrez d'abord un chemin",
            "Entrez d'abord une commande", "Sauvegarde auto avant restauration",
            "En cours…"],
-    "de": ["Agent Undo", "Erst Snapshot · Befehle prüfen · in einem Schritt zurück",
+    "de": ["Agent-Sicherung", "Erst Snapshot · Befehle prüfen · in einem Schritt zurück",
            "Ordner schützen", "Snapshots", "Befehl prüfen", "Erkenne…",
            "Erkannt", "Aktueller Ordner", "Häufige Arbeitsordner (tippen zum Füllen)",
            "Ordner oder Datei schützen", "z. B. D:\\mein-projekt oder ~/mein-projekt",
@@ -204,7 +204,7 @@ _ROWS = {
            "Arbeitet — einen Moment", "Zuerst einen Pfad eingeben",
            "Zuerst einen Befehl eingeben", "Auto-Sicherung vor Wiederherstellung",
            "Arbeitet…"],
-    "pt": ["Agent Undo", "Snapshot primeiro · julgar comandos · desfazer em um passo",
+    "pt": ["Fusível de segurança do agente", "Snapshot primeiro · julgar comandos · desfazer em um passo",
            "Proteger pasta", "Snapshots", "Verificar comando", "Detectando…",
            "Detectado", "Pasta atual", "Pastas frequentes (toque para preencher)",
            "Pasta ou arquivo a proteger", "ex. D:\\meu-projeto ou ~/meu-projeto",
@@ -231,7 +231,7 @@ _ROWS = {
            "Trabalhando, um momento", "Digite primeiro um caminho",
            "Digite primeiro um comando", "Backup automático antes de restaurar",
            "Trabalhando…"],
-    "ru": ["Agent Undo", "Снимок сначала · оценка команд · откат в один шаг",
+    "ru": ["Предохранитель агента", "Снимок сначала · оценка команд · откат в один шаг",
            "Защитить папку", "Снимки", "Проверка команды", "Определение…",
            "Определено", "Текущая папка", "Частые рабочие папки (нажмите, чтобы заполнить)",
            "Папка или файл для защиты", "напр. D:\\my-project или ~/my-project",
@@ -260,7 +260,7 @@ _ROWS = {
            "Работаю — минуту", "Сначала укажите путь",
            "Сначала укажите команду", "Автокопия перед восстановлением",
            "Работаю…"],
-    "ar": ["Agent Undo", "لقطة أولًا · تقييم الأوامر · تراجع بخطوة واحدة",
+    "ar": ["صمام أمان الوكيل", "لقطة أولًا · تقييم الأوامر · تراجع بخطوة واحدة",
            "حماية مجلد", "اللقطات", "فحص أمر", "جارٍ الكشف…", "تم الكشف",
            "المجلد الحالي", "مجلدات عمل شائعة (المس للتعبئة)",
            "المجلد أو الملف المراد حمايته", "مثال D:\\my-project أو ~/my-project",
@@ -292,7 +292,7 @@ HTML = r"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agent Undo</title>
+<title>智能体保险丝</title>
 <link rel="icon" href="data:image/svg+xml,__ICON_URI__">
 <style>
 :root{--bg:#fff;--side:#f5f5f7;--text:#1d1d1f;--sub:#86868b;--line:#e8e8ed;
@@ -455,6 +455,7 @@ function renderSide(){
   const u = ui();
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.title = u.title;
   $("#btitle").textContent = u.title; $("#bsub").textContent = u.sub;
   $("#nav").innerHTML = [["protect","◎"],["snapshots","↩"],["check","⚠"]]
     .map(([k,ic])=>`<button class="nav ${view===k?"on":""}" data-nav="${k}">

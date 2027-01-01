@@ -13,7 +13,7 @@ from pathlib import Path
 
 from .cli import main as _cli_main
 
-TITLE = 'agent-undo · Agent 保险丝'
+TITLE = "智能体保险丝"
 SUBTITLE = '让 AI 动手前先给文件夹拍快照，出事一键恢复；也可先判断一条命令危不危险（只判断、不执行）。'
 FIELDS = [{'key': 'path', 'label': '要保护的文件夹', 'kind': 'path_any'}, {'key': 'label', 'label': '快照备注（可空）'}, {'key': 'snapshot_id', 'label': '快照 ID', 'hint': '先点快照列表复制 ID'}, {'key': 'command', 'label': '要判断的命令', 'hint': '只判断，绝不执行'}]
 ACTIONS = [('snapshot', '📸 拍快照', False), ('list', '快照列表', False), ('diff', '看改动', False), ('restore', '↩️ 恢复快照', True), ('delete', '删除快照', True), ('check', '判断命令危险', False), ('rules', '危险规则', False)]  # (id, 按钮文字, 是否需确认)

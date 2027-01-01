@@ -71,5 +71,38 @@ class TestI18n(unittest.TestCase):
                               f"{filename} should link {other}")
 
 
+
+class TestAppNames(unittest.TestCase):
+    """应用名随语言切换：10 语言齐全、中文名正确、UI title 跟随语言。"""
+
+    def test_app_names_complete(self):
+        from agent_undo.i18n import APP_NAMES, LANGS
+        self.assertEqual(len(APP_NAMES), 10)
+        self.assertEqual(len(LANGS), 10)
+        self.assertTrue(all(name.strip() for name in APP_NAMES))
+        self.assertEqual(APP_NAMES[0], "智能体保险丝")
+
+    def test_app_name_per_language_and_fallback(self):
+        from agent_undo.i18n import APP_NAMES, LANGS, app_name
+        for lang, name in zip(LANGS, APP_NAMES):
+            self.assertEqual(app_name(lang), name)
+        self.assertEqual(app_name("zh"), "智能体保险丝")
+        self.assertEqual(app_name("xx-unknown"), "Agent Safety Fuse")
+        self.assertEqual(app_name(None), "Agent Safety Fuse")
+
+    def test_ui_title_switches_with_language(self):
+        from agent_undo.app_html import HTML, UI
+        from agent_undo.i18n import APP_NAMES
+        langs = ["zh-CN", "en", "ja", "ko", "es", "fr", "de", "pt", "ru", "ar"]
+        for lang, name in zip(langs, APP_NAMES):
+            self.assertEqual(UI[lang]["title"], name)
+        self.assertIn("<title>智能体保险丝</title>", HTML)
+        self.assertIn("document.title = u.title", HTML)
+
+    def test_window_titles_are_chinese_name(self):
+        from agent_undo import gui, webui
+        self.assertEqual(webui.TITLE, "智能体保险丝")
+        self.assertEqual(gui.TITLE, "智能体保险丝")
+
 if __name__ == "__main__":
     unittest.main()
