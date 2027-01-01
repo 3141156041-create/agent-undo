@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agent-undo"
-version = "0.2.2"
+version = "0.2.3"
 description = "Safety fuse for AI agents: pre-operation snapshots, dangerous-command judgement with hook-friendly exit codes, and one-step undo, in 10 languages"
 readme = "README.md"
 requires-python = ">=3.10"
